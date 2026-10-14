@@ -221,3 +221,4 @@ __marimo__/
 data/raw/*
 !data/raw/.gitkeep
 .venv/
+.DS_Store
